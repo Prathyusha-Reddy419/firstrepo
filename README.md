@@ -1,4 +1,4 @@
 # firstrepo
 This is my first  repository
 <br>
-Author- Prathyusha Reddy
+Author- Prathyusha Reddy Seelam
